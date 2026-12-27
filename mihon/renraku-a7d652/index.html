@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data:;connect-src 'none';form-action 'none';base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<title>今日ご連絡するお客様(見本)</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#1f2b2b;--sub:#586666;--line:#cfd8d6;--bg:#eef2f0;--main:#0f4c4a;--soft:#e2eeeb;--am:#b85c00;--am-bg:#fff3df;--font:"BIZ UDPGothic","Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--font);line-break:strict;overflow-wrap:anywhere}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #e08a00;outline-offset:2px}[hidden]{display:none!important}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+.sample{background:#ffdf6b;font-size:14px}.sample .w{padding-block:6px}
+.btn{min-height:44px;border:1px solid var(--main);border-radius:5px;background:#fff;color:var(--main);font-weight:700;padding:4px 16px}.btn.m{background:var(--main);color:#fff}.btn.go{background:var(--am);border-color:var(--am);color:#fff;font-size:18px;min-height:54px;padding:4px 26px}.btn:hover{filter:brightness(.94)}
+.hd{background:var(--main);color:#fff}.hd .w{padding-block:10px 14px}.hd h1{font-size:36px;line-height:1.2;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .15em}.hd h1 b{font-size:58px;line-height:1.05;color:#ffd36b;font-variant-numeric:tabular-nums}.hd .d{font-size:16px;opacity:.95}.hd .hs{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 40px}.hd .lt{font-size:24px;font-weight:700;line-height:1.2}.hd .lt b{font-size:38px;color:#ffd36b;font-variant-numeric:tabular-nums}.hd.z h1{font-size:24px;order:2}.hd.z h1 b{font-size:38px;color:inherit}.hd.z .lt{font-size:36px}.hd.z .lt b{font-size:58px;line-height:1.05}.sec.mr{margin-top:0}
+.top{background:#fff;border-bottom:1px solid var(--line)}.top .w{padding-block:10px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}.top p{flex:1 1 260px;font-size:15px}
+.er{color:#a32020;font-weight:700}.er:not(:empty){margin-top:14px}
+main{padding:14px 0 70px}
+.two{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:0 22px;align-items:start}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;width:100%;text-align:left;border:2px solid transparent;border-bottom-color:var(--line);background:#fff;padding:12px 16px}.it:hover{background:var(--soft)}.it.on{border-color:var(--main);background:var(--soft)}.it.nx{border-color:var(--am)}
+.it .n{font-size:18px;font-weight:700;line-height:1.4}.it .c,.it .t{font-size:14px;color:var(--sub);grid-column:1/3}.it .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.it .y{font-size:13px;font-weight:700;color:var(--main);align-self:center;text-align:right}.it .y.k1{color:var(--am)}.it.sent{background:#f5f7f6}.it.sent .n{font-weight:400;color:var(--sub)}
+.pn{background:#fff;border:2px solid var(--main);padding:14px 22px 0;position:sticky;top:14px}.pn.e{border:2px dashed #93a5a2;background:none;padding:70px 30px;text-align:center;font-weight:700;font-size:18px;color:var(--sub)}
+.pn h2{font-size:22px;line-height:1.4}.pn .i{font-size:14px;color:var(--sub)}
+.tk{background:var(--am-bg);padding:7px 12px;margin:8px 0 10px;font-size:15px}.tk b{font-size:13px;color:var(--am);margin-right:10px}
+.ml{display:grid;grid-template-columns:48px minmax(0,1fr);gap:6px 10px;align-items:center}.ml span{font-size:14px;color:var(--sub)}.ml input,.ml textarea{width:100%;border:1px solid #93a5a2;border-radius:4px;padding:6px 11px;background:#fff}.ml textarea{height:236px;grid-column:1/3;line-height:1.6;resize:vertical}.ml p{font-weight:700}
+.pn>.bs{position:sticky;bottom:0;background:#fff;padding:10px 0;margin:0}.pn>:last-child{padding-bottom:16px}.bs{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}.st{font-size:15px;font-weight:700;color:var(--main);margin-top:8px}.st.a{color:var(--am)}.note{font-size:14px;color:var(--sub);margin-top:6px}
+.done{display:grid;grid-template-columns:auto auto auto minmax(0,1fr);gap:8px 14px;margin:16px 0;align-items:baseline;font-size:18px}.done b{font-size:21px;color:var(--main)}.done i{font-style:normal;color:var(--sub)}
+.emp{background:#fff;padding:14px 18px;font-weight:700}
+details.sec{margin-top:18px}summary{cursor:pointer;font-weight:700;font-size:16px;min-height:44px;display:flex;align-items:center;gap:10px}summary::before{content:"+";width:22px;height:22px;line-height:20px;text-align:center;border:1px solid currentColor;border-radius:4px;flex:none}details[open]>summary::before{content:"−"}.sec>p{font-size:14px;color:var(--sub);margin-bottom:8px}
+.ls li{padding:8px 4px;border-bottom:1px solid var(--line);font-size:15px}.ls b{margin-right:10px}
+.nl{background:var(--am-bg);padding:12px 18px;margin-bottom:16px;font-size:15px}
+.set{background:#fff;border:1px solid var(--line);padding:8px 22px 24px;margin-top:34px}.set h3{font-size:17px;margin:20px 0 6px}.set:not([open]){padding-bottom:8px}
+.iv{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}.iv input{width:80px;text-align:right}.iv input,.iv select,.map select,.set input[type=date],.tp input,.tp textarea{border:1px solid #93a5a2;border-radius:5px;padding:4px 10px;background:#fff;min-height:44px}.iv b{min-width:11em}
+.chk{display:flex;gap:8px;align-items:center;min-height:44px}.chk input{width:20px;height:20px;accent-color:var(--main)}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:10px 22px}.map label,.tp label{display:grid;gap:2px;font-size:14px;font-weight:700}.map select{width:100%;font-weight:400;font-size:15px}
+.tp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.tp input,.tp textarea{width:100%;font-weight:400;font-size:16px;margin-bottom:8px}.tp textarea{height:270px}
+@media(max-width:860px){.w{padding:0 14px}.hd h1{font-size:25px}.hd h1 b{font-size:46px}.hd .hs{gap:0 24px}.hd .lt,.hd.z h1{font-size:19px}.hd .lt b,.hd.z h1 b{font-size:30px}.hd.z .lt{font-size:25px}.hd.z .lt b{font-size:46px}.two,.tp{grid-template-columns:minmax(0,1fr)}.pn{position:static;padding:16px 14px;margin:0 0 12px}.pn.e{display:none}.bs .btn{flex:1 1 auto}.top .btn{flex:1 1 auto}.done{grid-template-columns:auto 1fr;font-size:16px}.done b{font-size:18px}.ml textarea{height:330px}}
+</style>
+</head>
+<body>
+<div class="sample"><div class="w">見本です。最初に出るお客様は、すべて架空です。<b>エクセルもお名前も、このパソコンの外へ送りません。</b></div></div>
+<header class="hd" id="hd"><div class="w"><div class="hs"><h1>今日ご連絡するお客様:<b id="n"></b>人</h1><p class="lt" id="lt" hidden>予定を過ぎたお客様:<b id="ln"></b>人</p></div><p class="d"><span id="d"></span>　展示会のあとのご連絡を担当する方が、朝に開く画面です</p></div></header>
+<div class="top"><div class="w"><p id="st"></p><button class="btn" id="ex">直したリストをエクセルで保存</button><button class="btn m" id="re" hidden>エクセルを読み直す</button><button class="btn" id="op">お使いのエクセルを選ぶ</button><input type="file" id="fi" accept=".xlsx,.xlsm" hidden></div></div>
+<main><div class="w">
+<p class="er" id="er" role="alert"></p>
+<div id="list"></div>
+<details class="set" id="set"><summary>間隔・メールのひな形・列の見出しを変える</summary>
+<h3>ご連絡の間隔</h3>
+<div class="iv"><b>展示会の日から</b><input id="a" inputmode="numeric" aria-label="展示会の日から"><select id="au" aria-label="単位"><option value="d">日後</option><option value="w">週間後</option><option value="m">か月後</option></select></div>
+<div class="iv"><b>前回のご連絡から</b><input id="b" inputmode="numeric" aria-label="前回のご連絡から"><select id="bu" aria-label="単位"><option value="d">日後</option><option value="w">週間後</option><option value="m">か月後</option></select></div>
+<label class="chk"><input type="checkbox" id="we">土曜・日曜に当たった人は、次の月曜に出す</label><p class="note">祝日と会社のお休みは、まだ考えに入れていません。</p>
+<p class="er" id="ive"></p>
+<h3>メールのひな形</h3><p class="note">{会社名} {お名前} {展示会} {前回のお話} {担当} と書いた所に、リストの言葉が入ります。</p>
+<div class="tp"><div><label>展示会のお礼<input id="t1s"></label><textarea id="t1" aria-label="展示会のお礼の本文"></textarea></div><div><label>その後のご連絡<input id="t2s"></label><textarea id="t2" aria-label="その後のご連絡の本文"></textarea></div></div>
+<h3>エクセルの列の見出し</h3><p class="note">見出しの名前から自動で選んでいます。ちがう時は、選び直してください。</p><div class="iv" id="shb" hidden><b>読むシート</b><select id="sh" aria-label="読むシート"></select></div><div class="map" id="map"></div>
+<h3>日付を変えて試す</h3><input type="date" id="td" aria-label="試す日付"> <button class="btn" id="tdx">本当の今日にもどす</button>
+<h3>このソフトが覚えている物</h3><p class="note">最後に読んだリスト、「送った」を押した日、上の設定を、このパソコンのブラウザの中に覚えています。元のエクセルには、何も書きこみません。</p><p style="margin-top:8px"><button class="btn" id="rs">覚えている物を全部消す</button></p>
+</details>
+</div></main>
+<script>
+const $=i=>document.getElementById(i),H=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* --- 日付。時差でずれないよう、すべて「日」の数で計算する --- */
+const D=(y,m,d)=>Date.UTC(y,m-1,d)/864e5,U=n=>{const t=new Date(n*864e5);return{y:t.getUTCFullYear(),m:t.getUTCMonth()+1,d:t.getUTCDate(),w:t.getUTCDay()}};
+const real=()=>{const t=new Date();return D(t.getFullYear(),t.getMonth()+1,t.getDate())},ok=(y,m,d)=>{const u=U(D(y,m,d));return y>1950&&y<2100&&u.m==m&&u.d==d?D(y,m,d):null};
+const md=n=>{const u=U(n);return`${u.m}月${u.d}日(${'日月火水木金土'[u.w]})`},iso=n=>{const u=U(n),z=x=>String(x).padStart(2,'0');return`${u.y}-${z(u.m)}-${z(u.d)}`};
+function add(n,k,u){if(u=='d')return n+k;if(u=='w')return n+k*7;const x=U(n),t=x.y*12+x.m-1+k,y=Math.floor(t/12),m=t%12+1,last=U(D(y,m+1,1)-1).d;return D(y,m,Math.min(x.d,last))}
+function toDay(v,b04){if(v===''||v==null)return null;if(typeof v=='number')return v>=1&&v<80000?Math.floor(v)-(b04?24107:25569):NaN;
+  const s=v.normalize('NFKC').trim();if(!s)return null;let m=s.match(/^(\d{4})\s*[\/\-.年]\s*(\d{1,2})\s*[\/\-.月]\s*(\d{1,2})\s*日?(?!\d)/);if(m)return ok(+m[1],+m[2],+m[3])??NaN;
+  m=s.match(/^(?:R|令和)\s*(\d{1,2}|元)\s*[\/\-.年]\s*(\d{1,2})\s*[\/\-.月]\s*(\d{1,2})/i);if(m)return ok(2018+(m[1]=='元'?1:+m[1]),+m[2],+m[3])??NaN;return NaN}
+/* --- エクセル(xlsx)を読む。外の部品は使わない --- */
+async function unzip(buf){const b=new Uint8Array(buf),v=new DataView(buf);let e=b.length-22;while(e>=0&&v.getUint32(e,true)!=0x06054b50)e--;if(e<0)throw 0;
+  let p=v.getUint32(e+16,true);const F={},n=v.getUint16(e+10,true);for(let i=0;i<n;i++){const nl=v.getUint16(p+28,true),nm=new TextDecoder().decode(b.subarray(p+46,p+46+nl));F[nm]={me:v.getUint16(p+10,true),cs:v.getUint32(p+20,true),o:v.getUint32(p+42,true)};p+=46+nl+v.getUint16(p+30,true)+v.getUint16(p+32,true)}
+  return async nm=>{const f=F[nm]||F[Object.keys(F).find(k=>k.toLowerCase()==nm.toLowerCase())];if(!f)return null;const s=f.o+30+v.getUint16(f.o+26,true)+v.getUint16(f.o+28,true),d=b.subarray(s,s+f.cs);
+    const t=f.me==0?new TextDecoder().decode(d):await new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();return new DOMParser().parseFromString(t,'application/xml')}}
+const T=(x,n)=>[...x.getElementsByTagNameNS('*',n)];
+const txt=e=>T(e,'t').filter(t=>t.parentNode.localName!='rPh').map(t=>t.textContent).join('');   /* エクセルが持っている「ふりがな」は入れない */
+async function readX(buf){const z=await unzip(buf),wb=await z('xl/workbook.xml'),rl=await z('xl/_rels/workbook.xml.rels');if(!wb||!rl)throw 0;
+  const R={};T(rl,'Relationship').forEach(r=>R[r.getAttribute('Id')]=r.getAttribute('Target'));const ss=await z('xl/sharedStrings.xml'),SS=ss?T(ss,'si').map(txt):[];
+  const st=await z('xl/styles.xml'),CF={};if(st)T(st,'numFmt').forEach(x=>CF[x.getAttribute('numFmtId')]=(x.getAttribute('formatCode')||'').replace(/"[^"]*"|\[[^\]]*\]|\\./g,''));const DS=st?T(T(st,'cellXfs')[0]||st,'xf').map(x=>{const n=+x.getAttribute('numFmtId'),c=CF[n];return c?/[yd]/i.test(c)||/m/i.test(c)&&!/[hs]/i.test(c):n>=14&&n<=17||n==22||n>=27&&n<=36||n>=50&&n<=58}):[];   /* 日付として書かれた欄を見分ける(書き出す時に使う) */
+  const b04=T(wb,'workbookPr').some(x=>/^(1|true)$/.test(x.getAttribute('date1904')||'')),out=[];
+  for(const s of T(wb,'sheet')){if(s.getAttribute('state')&&s.getAttribute('state')!='visible')continue;const id=[...s.attributes].find(a=>a.localName=='id')?.value,t=R[id];if(!t)continue;const x=await z(t[0]=='/'?t.slice(1):'xl/'+t);if(!x)continue;
+    const rows=[];T(x,'row').forEach((r,ri)=>{const a=[],f=[];T(r,'c').forEach((c,ci)=>{const ref=(c.getAttribute('r')||'').match(/^[A-Z]+/);const k=ref?[...ref[0]].reduce((q,h)=>q*26+h.charCodeAt()-64,0)-1:ci,ty=c.getAttribute('t'),vv=T(c,'v')[0]?.textContent??'';a[k]=ty=='s'?SS[+vv]??'':ty=='inlineStr'?txt(c):ty=='str'?vv:ty=='e'?'':ty=='b'?(vv=='1'?'はい':''):vv===''?'':+vv;if(typeof a[k]=='number'&&DS[+c.getAttribute('s')||0])f[k]=1});rows.push({n:+r.getAttribute('r')||ri+1,a,f})});
+    out.push({name:s.getAttribute('name'),rows})}
+  if(!out.length)throw 0;return{b04,sheets:out}}
+/* --- 列の見出し --- */
+const FD=[['co','会社名',/会社|社名|店名|法人|貴社/],['nm','お名前',/^(お|ご)?(名前|氏名)|担当者(名|様)?$|ご担当|お客様名|顧客名/],['ml','メール',/メール|mail/i],['tl','電話',/電話|tel|携帯/i],['ev','展示会の名前',/展示会(名|の名前)?$|イベント(名)?$|出会い|きっかけ/],['ed','展示会の日',/展示会.*日|名刺.*日|お会いした日|イベント.*日|初回.*日/],['ld','前回のご連絡日',/^(?!次).*((前回|最終|最後).*(日|連絡$)|連絡日)/],['tk','前回のお話',/話|内容|メモ|備考|商談/],['ow','担当(会社の人)',/^(担当|自社担当|弊社担当|営業担当|営業)$/],['no','連絡しない',/連絡(しない|不要|停止)|不要|停止|お断り/]];
+const lab=v=>String(v??'').normalize('NFKC').replace(/\s/g,'');
+function guess(rows){let hi=0,best=-1;rows.slice(0,15).forEach((r,i)=>{const n=FD.filter(f=>r.a.some(v=>typeof v=='string'&&v&&lab(v).length<16&&f[2].test(lab(v)))).length;if(n>best){best=n;hi=i}});
+  const h=[...(rows[hi]?.a||[])].map(lab),M={},used=new Set();for(const k of['no','ed','ld','ev','ml','tl','ow','nm','co','tk']){const f=FD.find(x=>x[0]==k),i=h.findIndex((v,j)=>v&&!used.has(j)&&f[2].test(v));if(i>=0){M[k]=i;used.add(i)}}return{hi,h,M}}
+/* --- 覚えておく(このブラウザの中) --- */
+const db=new Promise((r,j)=>{const q=indexedDB.open('kyou-renraku',1);q.onupgradeneeded=()=>q.result.createObjectStore('k');q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});
+const put=async(k,v)=>{try{const d=await db;await new Promise((r,j)=>{const t=d.transaction('k','readwrite');t.objectStore('k').put(v,k);t.oncomplete=r;t.onerror=t.onabort=()=>j(t.error)})}catch(_){}},get=async k=>{try{const d=await db;return await new Promise(r=>{const q=d.transaction('k').objectStore('k').get(k);q.onsuccess=()=>r(q.result);q.onerror=()=>r()})}catch(_){}};
+const S0=()=>({a:3,au:'d',b:1,bu:'m',we:true,t1s:'{展示会}のお礼(見本の香り)',t1:'{会社名}\n{お名前}様\n\n見本の香り株式会社の{担当}です。\n{展示会}では、お立ち寄りいただきありがとうございました。\n\nその時に、次のお話をうかがいました。\n{前回のお話}\n\n合いそうな見本をお送りできます。\nご希望でしたら、このメールにご返信ください。',t2s:'その後、いかがですか(見本の香り)',t2:'{会社名}\n{お名前}様\n\n見本の香り株式会社の{担当}です。\n前回は、次のお話をうかがいました。\n{前回のお話}\n\nその後、いかがですか。\n見本のご希望や、お困りの点がありましたら、お知らせください。',maps:{}});
+let S=S0(),B=null,sent={},fh=null,test=null,G=null,edit={},sel=null;   /* B=読んだリスト G=列 sent=「送った」を押した人と日 */
+const today=()=>test??real(),save=()=>put('set',S),SK='kyou-renraku-okutta',keepS=()=>{if(!B.demo)try{localStorage.setItem(SK,JSON.stringify(sent))}catch(_){$('er').textContent='このブラウザでは、「送った」の印を覚えられません。閉じる前に、エクセルで保存してください。'}},getS=()=>{try{return JSON.parse(localStorage.getItem(SK))||{}}catch(_){return{}}};
+/* --- だれに、いつ連絡するか --- */
+const we=()=>S.we&&!(B?.demo&&[0,6].includes(U(today()).w));   /* 見本は、土日に開いても5人出す */
+const shift=n=>{const w=U(n).w;return we()?n+(w==6?2:w==0?1:0):n};
+const plan=(ed,ld)=>ld!=null&&(ed==null||ld>=ed)?{k:2,on:shift(add(ld,S.b,S.bu)),from:ld}:ed!=null?{k:1,on:shift(add(ed,S.a,S.au)),from:ed}:null;
+function calc(){const s=B.sheets[B.i],M=G.M,R={now:[],late:[],next:[],sent:[],bad:[],no:0,all:0},t=today();for(const r of s.rows.slice(G.hi+1)){const g=k=>M[k]==null?'':r.a[M[k]]??'',o={row:r.n};for(const[k]of FD)o[k]=k=='ed'||k=='ld'?toDay(g(k),B.b04):String(g(k)).trim();
+  if(!o.co&&!o.nm)continue;R.all++;if(o.no&&!/^(いいえ|×|x|0|無|なし|-)$/i.test(o.no)){R.no++;continue}
+  o.id=[o.co,o.nm,o.ml].join('|');const z=sent[o.id];if(z&&z.on<=t&&!(o.ld>=z.on&&z.on<t)){o.was=o.ld;o.ld=z.on}
+  if(Number.isNaN(o.ed)||Number.isNaN(o.ld)){o.why=['ed','ld'].some(k=>/^\s*\d{1,2}\s*[\/\-.月]\s*\d{1,2}\s*日?\s*$/.test(String(g(k)).normalize('NFKC')))?'日付に、年が入っていません':'日付が読めません';R.bad.push(o);continue}if((o.ed??-1)>t||(o.ld??-1)>t){o.why='日付が、今日より先になっています';R.bad.push(o);continue}
+  const p=plan(o.ed,o.ld);if(!p){o.why='展示会の日も、前回のご連絡日もありません';R.bad.push(o);continue}Object.assign(o,p);if(z?.on==t){R.sent.push(o);continue}(o.on==t?R.now:o.on<t?R.late:R.next).push(o)}
+  R.late.sort((a,b)=>b.on-a.on);R.next.sort((a,b)=>a.on-b.on);return R}
+const UN={d:'日',w:'週間',m:'か月'};
+/* リストのメモを「。」や改行で分けて、1つずつ並べる */
+const talk=o=>o.tk.split(/[。\n]+/).map(x=>x.trim()).filter(Boolean).map(x=>'・'+x).join('\n')||'〔前回のお話〕';
+/* お話が空のお客様は、「お話をうかがいました」の段落と、「担当」の空きを出さない */
+const fill=(s,o)=>(o.tk.replace(/[。\s]/g,'')?s:s.split(/\n{2,}/).map(b=>b.includes('{前回のお話}')?b.split('\n').filter((l,i,A)=>!l.includes('{前回のお話}')&&!(A[i+1]||'').includes('{前回のお話}')).join('\n'):b).filter(b=>b.trim()).join('\n\n')).replace(/\{(会社名|お名前|展示会|前回のお話|担当)\}/g,(_,k)=>({会社名:o.co,お名前:o.nm||'ご担当者',展示会:o.ev||'展示会',前回のお話:talk(o),担当:o.ow||'〔お名前〕'}[k]));
+const why=o=>o.k==1?`展示会から${S.a}${UN[S.au]}`:`前回から${S.b}${UN[S.bu]}`,mob=matchMedia('(max-width:860px)');
+let A={},Q=[];
+const item=(o,c='')=>{A[o.id]=o;const z=o.was!==undefined;return`<li data-l="${H(o.id)}"><button class="it ${c}${sel==o.id?' on':''}" data-p="${H(o.id)}" aria-expanded="${sel==o.id}"><span class="n">${H(o.nm||'(お名前なし)')} 様</span><span class="y k${o.k}">${z?'送りました':o.on<today()?`${md(o.on)}の予定<br>${today()-o.on}日過ぎ`:why(o)}</span><span class="c">${H(o.co)}</span><span class="t">${z?`次のご連絡は ${md(o.on)}`:H(o.tk)||'前回のお話は、書かれていません'}</span></button></li>`};
+function panel(o){if(!o)return'<div class="pn e">お客様を押すと、メールの下書きが出ます</div>';
+  const top=`<h2>${H(o.nm||'(お名前なし)')} 様</h2><p class="i">${H(o.co)}${o.tl?` / 電話 ${H(o.tl)}`:''}${o.ow?` / 担当 ${H(o.ow)}`:''} / リストの${o.row}行目</p>`;
+  if(o.was!==undefined)return`<div class="pn" aria-live="polite">${top}<div class="done"><span>前回のご連絡日</span><i>${o.was==null?'なし':Number.isNaN(o.was)?'読めない日付':md(o.was)}</i><i>→</i><b>${md(o.ld)}</b><span>次のご連絡日</span><i></i><i>→</i><b>${md(o.on)}</b></div><p class="note">次のご連絡日は、今日から${S.b}${UN[S.bu]}後で決めました。${we()?'土日に当たる時は、次の月曜です。':''}</p><div class="bs">${Q.length?'<button class="btn m" id="nx">次のお客様へ</button>':''}<button class="btn" id="un">まちがえたので、元に戻す</button></div><p class="note">「送った」の記録は、${B.demo?'見本のお客様では残りません。お使いのエクセルを読んだ時は、':''}このパソコンの、このブラウザの中に残ります。元のエクセルは変わりません。「直したリストをエクセルで保存」で、日付の入ったリストが出ます。</p></div>`;
+  const E=edit[o.id]||{s:fill(S['t'+o.k+'s'],o),b:fill(S['t'+o.k],o)};
+  return`<div class="pn">${top}${o.on<today()?`<p class="st a">予定の日(${md(o.on)})から、${today()-o.on}日過ぎています。${today()-o.on>6?'「ご連絡が遅くなりました」など、文を足すか見てください。':''}</p>`:''}<div class="tk"><b>前回のお話(リストに書かれた物)</b>${H(o.tk)||'書かれていません'}</div><div class="ml"><span>宛先</span><p>${H(o.ml)||'<span style="color:var(--am)">リストに、メールの宛先がありません</span>'}</p><span>件名</span><input id="ms" aria-label="件名" value="${H(E.s)}"><textarea id="mb" aria-label="本文">${H(E.b)}</textarea></div>
+  <div class="bs">${o.ml?'<button class="btn go" id="om">メールを開く</button>':''}<button class="btn${o.ml?'':' m'}" id="cp">文をコピー</button><button class="btn m" id="sn" style="margin-left:auto">送った</button></div><p class="st" id="ps" aria-live="polite"></p><p class="note">${o.tk?'前回のお話が、そのまま入っています。お客様に見せてよい言葉か、読んでから送ってください。':''}送るのは、メールソフトでご自分で押します。「送った」の記録は、このブラウザの中だけに残ります。</p></div>`}
+function draw(){A={};$('list').innerHTML='';const t=today();$('d').textContent=md(t)+(test!=null?'(試している日付です)':'');$('re').hidden=!fh;
+  $('st').innerHTML=B.demo?'<b>架空のお客様</b>を出しています。 <button class="btn" id="mk">試すエクセルをもらう</button>':`<b>${H(B.name)}</b> を ${H(B.at)} に読みました。`;if($('mk'))$('mk').onclick=giveX;
+  $('ex').disabled=false;if(G.M.co==null&&G.M.nm==null||G.M.ed==null&&G.M.ld==null){$('n').textContent='0';$('lt').hidden=true;$('hd').classList.remove('z');$('ex').disabled=true;$('list').innerHTML='<div class="emp">会社名(またはお名前)と、日付の列が見つかりません。下の「エクセルの列の見出し」で選んでください。</div>';$('set').open=true;return}
+  const R=calc(),a=R.now,l=R.late;const tdone=R.sent.some(o=>plan(o.ed,o.was)?.on==t);   /* 送った人の中に、今日ちょうどの人がいたか */Q=[...a,...l];$('n').textContent=a.length;$('lt').hidden=!l.length;$('ln').textContent=l.length;$('hd').classList.toggle('z',!a.length&&!!l.length);
+  if(!sel&&Q[0]&&!mob.matches&&first){sel=Q[0].id;first=false}const f=!sel?Q[0]:null,sec=(k,t,h,op)=>`<details class="sec" data-k="${k}"${op?' open':''}><summary>${t}</summary>${h}</details>`;
+  let h=(G.M.ld==null?`<div class="nl"><b>このエクセルには「前回のご連絡日」の列がありません。</b>「送った」を押した日は、このパソコンで覚えます。「直したリストをエクセルで保存」を押すと、その列を足して出します。</div>`:'')+`<div class="two"><div><ul>${a.map(o=>item(o,o==f?'nx':'')).join('')}</ul>${a.length?'':`<div class="emp">${R.sent.length?(tdone?'今日の分は、終わりました。':'')+(l.length?`予定を過ぎたお客様が、あと${l.length}人います。`:tdone?'予定を過ぎたお客様も、いません。':'予定を過ぎたお客様へのご連絡は、全部終わりました。'):l.length?`今日ちょうどのお客様はいませんが、予定を過ぎたお客様が${l.length}人います。`:R.bad.length?`連絡する日が決められない行が、${R.bad.length}人分あります。下の「日付を見てほしい行」を見てください。`:'今日にあたるお客様は、いません。'}${!l.length&&R.next[0]?`<br>次は${md(R.next[0].on)}に${R.next.filter(o=>o.on==R.next[0].on).length}人です。`:''}</div>`}`;
+  if(R.sent.length)h+=`<p class="note" style="margin-top:16px">今日送ったお客様 ${R.sent.length}人</p><ul>${R.sent.map(o=>item(o,'sent')).join('')}</ul>`;
+  const ul=x=>`<ul>${x.map(o=>item(o,o==f?'nx':'')).join('')}</ul>`,hd=l.slice(0,LN),mr=l.slice(LN);if(l.length)h+=sec('late',`予定を過ぎたお客様 ${l.length}人(予定の日が近い順)`,ul(hd)+(mr.length?`<details class="sec mr" data-k="more"${mr.some(o=>o.id==sel)?' open':''}><summary>もっと前のお客様 ${mr.length}人</summary>${ul(mr)}</details>`:''),true);
+  const w=R.next.filter(o=>o.on<=t+7);if(w.length)h+=sec('nx',`これから7日のお客様 ${w.length}人`,`<ul class="ls">${w.map(o=>`<li><b>${md(o.on)}</b>${H(o.co)} ${H(o.nm)} 様</li>`).join('')}</ul>`);
+  if(R.bad.length)h+=sec('bad',`日付を見てほしい行 ${R.bad.length}人`,`<p>連絡する日が決められないので、上には出していません。</p><ul class="ls">${R.bad.map(o=>`<li><b>${o.row}行目</b>${H(o.co)} ${H(o.nm)} 様:${o.why}</li>`).join('')}</ul>`,!a.length&&!l.length);
+  h+=`<p class="note" style="margin-top:14px">リスト全体 ${R.all}人${R.no?`(「連絡しない」の印がある${R.no}人は、出していません)`:''}</p></div><div id="pw"></div></div>`;$('list').innerHTML=h;
+  if(sel&&!A[sel])sel=null;$('pw').innerHTML=panel(A[sel]);if(mob.matches&&sel)[...document.querySelectorAll('[data-l]')].find(e=>e.dataset.l==sel)?.append($('pw'));
+  document.querySelectorAll('details.sec').forEach(d=>{if(d.dataset.k in opn)d.open=opn[d.dataset.k]||!!sel&&[...d.querySelectorAll('[data-l]')].some(e=>e.dataset.l==sel);d.ontoggle=()=>opn[d.dataset.k]=d.open})}
+let first=false;const opn={},LN=10;mob.onchange=()=>draw();
+function form(){for(const k of['a','au','b','bu','t1s','t1','t2s','t2'])$(k).value=S[k];$('we').checked=S.we;$('td').value=iso(today());
+  $('shb').hidden=B.sheets.length<2;$('sh').innerHTML=B.sheets.map((s,i)=>`<option value="${i}"${i==B.i?' selected':''}>${H(s.name)}</option>`).join('');
+  $('map').innerHTML=FD.map(([k,n])=>`<label>${n}<select data-f="${k}"><option value="">(なし)</option>${G.h.map((v,i)=>v?`<option value="${i}"${G.M[k]===i?' selected':''}>${H(v)}</option>`:'').join('')}</select></label>`).join('')}
+const sig=()=>B.sheets[B.i].name+'|'+G.h.join('|');
+function use(b){B=b;for(const k in opn)delete opn[k];G=guess(B.sheets[B.i].rows);const m=S.maps[sig()];if(m)G.M={...m};form();draw()}
+async function load(f,h){$('er').textContent='';try{const r=await readX(await f.arrayBuffer());let i=r.sheets.map(s=>Object.keys(guess(s.rows).M).length),k=B&&!B.demo&&r.sheets[B.i]?.name==B.sheets[B.i].name?B.i:i.indexOf(Math.max(...i));const n=new Date();test=null;edit={};sel=null;first=true;if(B?.demo)sent=getS();
+    use({...r,i:k,name:f.name,at:`${n.getMonth()+1}月${n.getDate()}日 ${n.getHours()}時${String(n.getMinutes()).padStart(2,'0')}分`});await put('list',B);if(h!==undefined){fh=h;await put('fh',h);draw()}return true}
+  catch(e){$('er').textContent=`「${f.name}」を開けませんでした。エクセルの「.xlsx」の形か、パスワードがかかっていないかを見てください。`;return false}}
+$('op').onclick=async()=>{if(window.showOpenFilePicker){try{const[h]=await showOpenFilePicker({types:[{description:'エクセル',accept:{'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet':['.xlsx','.xlsm']}}]});await load(await h.getFile(),h)}catch(e){if(e.name!='AbortError')$('fi').click()}}else $('fi').click()};
+$('fi').onchange=async e=>{const f=e.target.files[0];if(f)await load(f,null);e.target.value=''};
+async function again(ask){if(!fh)return;try{const o={mode:'read'};let p=await fh.queryPermission(o);if(p!='granted'&&ask)p=await fh.requestPermission(o);if(p!='granted'){if(ask)$('er').textContent='読む許しが出なかったので、前に読んだリストのままです。';return}await load(await fh.getFile())}catch(_){$('er').textContent='前に選んだエクセルが見つかりません。場所か名前が変わっていたら、「お使いのエクセルを選ぶ」から選び直してください。'}}
+$('re').onclick=()=>again(true);
+/* --- メールを開く。長すぎるとWindowsで開かないことがあるので、その時は本文をコピーに切りかえる --- */
+const MAX=2000,enc=s=>encodeURIComponent(s.replace(/\r?\n/g,'\r\n')),mailUrl=(to,s,b)=>`mailto:${enc(to).replace(/%40/g,'@')}?subject=${enc(s)}${b?'&body='+enc(b):''}`;
+function openMail(u){location.href=u}
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(_){const a=$('mb');a.select();return document.execCommand('copy')}}
+const say=(t,a)=>{const e=$('ps');e.textContent=t;e.classList.toggle('a',!!a)};
+const pick=id=>{sel=id;draw();const e=$('pw');if(mob.matches)e.scrollIntoView({block:'nearest'});(document.querySelector('.it.on')||e).focus({preventScroll:true})};
+$('list').addEventListener('input',e=>{if(e.target.id=='ms'||e.target.id=='mb')edit[sel]={s:$('ms').value,b:$('mb').value}});
+$('list').addEventListener('click',async e=>{const q=e.target.closest('button');if(!q)return;const o=A[sel];
+  if(q.dataset.p!=null)pick(q.dataset.p==sel&&mob.matches?null:q.dataset.p);
+  else if(q.id=='nx')pick(Q[0].id);
+  else if(q.id=='un'){delete sent[sel];keepS();draw();say('元に戻しました。')}
+  else if(q.id=='sn'){sent[sel]={on:today()};delete edit[sel];keepS();draw();($('nx')||$('un')).focus({preventScroll:true});if(mob.matches)$('pw').scrollIntoView({block:'nearest'});else scrollTo(0,0)}
+  else if(q.id=='cp')say(await copy($('mb').value)?'本文をコピーしました。':'コピーできませんでした。本文を選んでコピーしてください。');
+  else if(q.id=='om'){const s=$('ms').value,b=$('mb').value,u=mailUrl(o.ml,s,b);if(u.length<=MAX){openMail(u);say('メールソフトを開きました。送ったら「送った」を押してください。')}else{const y=await copy(b);openMail(mailUrl(o.ml,s,''));say(y?'文が長いので、宛先と件名だけでメールを開きました。本文はコピーしてあるので、貼り付けてください。':'文が長いので、宛先と件名だけでメールを開きました。本文は「文をコピー」で写してください。',1)}}});
+for(const k of['a','b'])$(k).oninput=()=>{const v=$(k).value.normalize('NFKC').trim(),y=/^\d{1,3}$/.test(v)&&+v>0;$('ive').textContent=y?'':'間隔は、1から999までの数字で入れてください。';if(y){S[k]=+v;save();edit={};draw()}};
+for(const k of['au','bu'])$(k).onchange=()=>{S[k]=$(k).value;save();draw()};$('we').onchange=()=>{S.we=$('we').checked;save();draw()};
+for(const k of['t1s','t1','t2s','t2'])$(k).oninput=()=>{S[k]=$(k).value;save();edit={};draw()};
+$('map').onchange=e=>{const k=e.target.dataset.f,v=e.target.value;if(v==='')delete G.M[k];else G.M[k]=+v;S.maps[sig()]={...G.M};if(!B.demo)save();edit={};draw()};
+$('sh').onchange=()=>{B.i=+$('sh').value;put('list',B);use(B)};
+$('td').onchange=()=>{const m=$('td').value.match(/^(\d+)-(\d+)-(\d+)$/);if(m){test=D(+m[1],+m[2],+m[3]);sel=null;first=true;for(const k in opn)delete opn[k];draw()}};$('tdx').onclick=()=>{test=null;$('td').value=iso(today());draw()};
+$('rs').onclick=async()=>{if(!confirm('最後に読んだリスト、「送った」の印、設定を、このブラウザから消します。エクセルのファイルは消えません。'))return;const d=await db;await new Promise(r=>{const t=d.transaction('k','readwrite');t.objectStore('k').clear();t.oncomplete=r});localStorage.removeItem(SK);S=S0();fh=null;$('set').open=false;$('er').textContent='';demo();scrollTo(0,0)};
+/* --- 架空のお客様。日付は、開いた日に合わせて作る --- */
+const HD=['会社名','お名前','メール','電話','展示会','展示会の日','前回のご連絡日','前回のお話','担当','連絡しない'];
+function fake(){let t=real();const inv=(x,k)=>{for(let i=1;i<45;i++)if((k==1?shift(add(x-i,S.a,S.au)):shift(add(x-i,S.b,S.bu)))==x)return x-i;return null},b0=B,t0=test;
+  for(;;t++){B={demo:true};test=t;if(inv(t,1)!=null&&inv(t,2)!=null)break}const e=inv(t,1),l=inv(t,2);B=b0;test=t0;const x='見本の香り展',y='暮らしの雑貨展';
+  return{t,rows:[['見本ホテル海の丘','青木 みなと','aoki@example.com','000-0000-0001',x,e,'','ロビーに置く、強すぎない香り。電源のない場所でも使える物','佐藤',''],['架空雑貨店 こもれび','石田 はな','ishida@example.com','000-0000-0002',x,e,'','ギフト用の小さいキャンドル。2月の売り場がえの前に見本を見たい','佐藤',''],['架空家具 もくめ','小林 かえで','kobayashi@example.com','000-0000-0003',x,e,'','展示の部屋に合う、木の香り','鈴木',''],
+  ['見本美容室リーフ','上野 そら','ueno@example.com','000-0000-0004',y,l-20,l,'業務用の香りの機械を1台試したい。置き場所の寸法をお知らせいただく','鈴木',''],['架空クリニック待合室','江川 あおい','','000-0000-0005',y,l-34,l,'待合室に置く、弱めの香り','鈴木',''],
+  ['見本旅館 月の音','大西 りく','onishi@example.com','000-0000-0006',y,t-40,l-6,'客室用のお香。小分けの包み','佐藤',''],['架空カフェ まどべ','川村 ゆい','kawamura@example.com','000-0000-0007',x,e,t-1,'カタログをお送りした','鈴木',''],
+  ['見本書店 しおり','木下 れん','kinoshita@example.com','000-0000-0008',x,t-1,'','レジ横に置ける小さい物','佐藤',''],['見本スパ しずく','斉藤 なお','saito@example.com','000-0000-0009',y,t-60,t-20,'春の新しい香りのお知らせ','佐藤',''],
+  ['架空百貨店 催事係','清水 まこと','shimizu@example.com','000-0000-0010',y,t-50,l,'今は予定なし','佐藤','不要'],['見本花店 はなうた','高田 しおん','takada@example.com','000-0000-0011',y,'先月の終わりごろ','','花束に付ける香りのカード','鈴木','']]}}
+function demo(){const f=fake();sent={};edit={};sel=null;test=f.t==real()?null:f.t;first=true;const rows=[{n:1,a:HD,f:[]},...f.rows.map((r,i)=>({n:i+2,f:[],a:r.map((v,j)=>(j==5||j==6)&&typeof v=='number'?v+25569:v)}))];fh=null;use({b04:false,sheets:[{name:'お客様リスト',rows}],i:0,demo:true,name:'架空のお客様'})}
+/* --- エクセルを作る(外の部品は使わない) --- */
+const CT=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0}),crc=b=>{let c=~0;for(const x of b)c=CT[(c^x)&255]^(c>>>8);return ~c>>>0};
+function zip(fs){const out=[],cen=[];let off=0;for(const[name,s]of fs){const n=new TextEncoder().encode(name),b=new TextEncoder().encode(s),c=crc(b),h=cd=>{const v=new DataView(new ArrayBuffer(cd?46:30));let p=0;const w2=x=>{v.setUint16(p,x,true);p+=2},w4=x=>{v.setUint32(p,x,true);p+=4};w4(cd?0x02014b50:0x04034b50);if(cd)w2(20);w2(20);w2(0);w2(0);w2(0);w2(0x21);w4(c);w4(b.length);w4(b.length);w2(n.length);w2(0);if(cd){w2(0);w2(0);w2(0);w4(0);w4(off)}return new Uint8Array(v.buffer)};cen.push(h(1),n);out.push(h(0),n,b);off+=30+n.length+b.length}
+  const cs=cen.reduce((a,x)=>a+x.length,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,fs.length,true);e.setUint16(10,fs.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);return new Blob([...out,...cen,new Uint8Array(e.buffer)],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})}
+const col=j=>{let s='';for(j++;j;j=(j-1)/26|0)s=String.fromCharCode(65+(j-1)%26)+s;return s};
+/* rows=[{n:行の番号,c:[[値,書き方]]}] 書き方 0=そのまま 1=日付 2=見出し 3=折り返す */
+function book(name,rows,wd,b04,file){const X='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',N='http://schemas.openxmlformats.org/',M=N+'spreadsheetml/2006/main',R=N+'officeDocument/2006/relationships',ok=s=>H(String(s).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]/g,''));
+  const sh=rows.map(r=>`<row r="${r.n}">${Array.from(r.c,(x,j)=>{if(!x||x[0]===''||x[0]==null)return'';const[v,s]=x,at=`r="${col(j)}${r.n}"${s?` s="${s}"`:''}`;return typeof v=='number'?`<c ${at}><v>${v}</v></c>`:`<c ${at} t="inlineStr"><is><t xml:space="preserve">${ok(v)}</t></is></c>`}).join('')}</row>`).join('');
+  const b=zip([['[Content_Types].xml',X+`<Types xmlns="${N}package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`],
+  ['_rels/.rels',X+`<Relationships xmlns="${N}package/2006/relationships"><Relationship Id="rId1" Type="${R}/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+  ['xl/workbook.xml',X+`<workbook xmlns="${M}" xmlns:r="${R}">${b04?'<workbookPr date1904="1"/>':''}<sheets><sheet name="${ok(name)}" sheetId="1" r:id="rId1"/></sheets></workbook>`],
+  ['xl/_rels/workbook.xml.rels',X+`<Relationships xmlns="${N}package/2006/relationships"><Relationship Id="rId1" Type="${R}/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="${R}/styles" Target="styles.xml"/></Relationships>`],
+  ['xl/styles.xml',X+`<styleSheet xmlns="${M}"><fonts count="2"><font><sz val="11"/><name val="Yu Gothic"/></font><font><b/><sz val="11"/><name val="Yu Gothic"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="4"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="14" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`],
+  ['xl/worksheets/sheet1.xml',X+`<worksheet xmlns="${M}"><cols>${wd.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w}" customWidth="1"/>`).join('')}</cols><sheetData>${sh}</sheetData></worksheet>`]]);
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function giveX(){const f=fake();book('お客様リスト',[HD,...f.rows].map((r,i)=>({n:i+1,c:r.map((v,j)=>typeof v=='number'?[v+25569,1]:[v,!i?2:j==7?3:0])})),[24,14,26,16,18,14,16,52,8,12],false,'お客様リスト_見本(架空).xlsx')}
+/* 直したリストを出す。「送った」日を前回のご連絡日に入れ、次のご連絡日の列を足す。元のファイルは変えない */
+$('ex').onclick=()=>{const s=B.sheets[B.i],R=calc(),O=new Map([...R.now,...R.late,...R.next,...R.sent].map(o=>[o.row,o])),off=B.b04?24107:25569;let n=Math.max(...s.rows.map(r=>r.a.length)),l=G.M.ld,add_=l==null;if(add_)l=n++;let x=G.h.indexOf('次のご連絡日');if(x<0)x=n++;
+  const rows=s.rows.map((r,i)=>{const c=Array.from({length:n},(_,j)=>{const v=r.a[j]??'';return[v,i==G.hi?2:typeof v=='number'&&(r.f[j]||j==G.M.ed||j==G.M.ld)?1:j==G.M.tk&&i>G.hi?3:0]});if(i==G.hi){if(add_)c[l]=['前回のご連絡日',2];c[x]=['次のご連絡日',2]}else if(i>G.hi){const o=O.get(r.n);if(o?.was!==undefined)c[l]=[o.ld+off,1];c[x]=o?[o.on+off,1]:['',0]}return{n:r.n,c}});
+  book(s.name,rows,Array.from({length:n},(_,j)=>j==G.M.tk?52:j==G.M.ml?26:j==G.M.co?24:16),B.b04,`${B.name.replace(/\.xls[xm]$/i,'')}_${iso(today())}.xlsx`);$('er').textContent='';const m=$('st').querySelector('.sv')||$('st').appendChild(Object.assign(document.createElement('span'),{className:'sv'}));m.textContent=' 新しいエクセルを保存しました。元のエクセルは変えていません。'};
+/* --- 開いた時。前に読んだリストを、今日の日付で出す --- */
+let day=real();const wake=()=>{if(real()!=day){day=real();if(B.demo)demo();else{draw();again(false)}}};addEventListener('focus',wake);setInterval(wake,60000);
+(async()=>{const s=await get('set');if(s)S={...S0(),...s};fh=await get('fh')||null;const b=await get('list');if(b){sent=getS();use(b);await again(false)}else demo()})();
+</script>
+</body>
+</html>
