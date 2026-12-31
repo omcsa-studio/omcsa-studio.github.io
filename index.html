@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="./icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#0f1b2d; --navy2:#16263d; --ink:#0f1b2d; --paper:#f6f4ef; --white:#fff;
@@ -304,6 +304,22 @@ footer{background:#0a1220;color:rgba(255,255,255,.7);font-size:13px;padding:34px
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
 footer .logo{color:#fff;font-size:18px}
 footer p{max-width:46em}
+
+/* 欄の背景:同じ塗り壁に、朝・夜・昼の光を当てた3Dの面 */
+.bgx{position:relative;isolation:isolate}
+.bg{position:absolute;inset:0 0 auto;z-index:-1;width:100%;height:min(100%,max(56.25vw,620px));object-fit:cover;object-position:100% 0;pointer-events:none;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+#service .bg{opacity:.8}@media (max-width:860px){#service .bg{opacity:.5}}
+.bg.fl{transform:scaleX(-1)}
+.contact.bgx{padding-bottom:clamp(330px,40vw,600px);background:#0a1019}
+.contact .bg{inset:auto 0 0;height:100%;object-position:50% 100%;-webkit-mask-image:none;mask-image:none}
+.contact .ask{background:rgba(16,27,44,.86)}
+#works+section{border-top:0}
+
+/* トップ:今の形のまま、後ろを「夜の部屋の壁」に */
+.h2x .bg{inset:-8% 0;height:116%;-webkit-mask-image:none;mask-image:none;object-position:100% 0;transform:translate3d(0,calc(var(--s,0)*.16px),0)}
+.h2x .phone{border-color:#0b1422;box-shadow:-26px 34px 44px -8px rgba(3,7,14,.62),0 2px 3px rgba(0,0,0,.5)}
+@media (max-width:860px){.h2x .bg{inset:auto 0 -6%;height:64%;object-position:74% 0;-webkit-mask-image:linear-gradient(transparent,#000 34%);mask-image:linear-gradient(transparent,#000 34%)}}
+@media (prefers-reduced-motion:reduce){.h2x .bg{transform:none}}
 </style>
 </head>
 <body>
@@ -319,7 +335,7 @@ footer p{max-width:46em}
 </header>
 
 <main id="top">
-<div class="hero">
+<div class="hero h2x bgx"><img class="bg" src="./media/top/yoru.webp" alt="" fetchpriority="high" width="1800" height="1013">
   <div class="wrap">
     <div>
       <p class="eyebrow">VIDEO / DESIGN / WEB PARTNER</p>
@@ -335,14 +351,14 @@ footer p{max-width:46em}
   </div>
 </div>
 
-<section id="works">
+<section id="works" class="bgx"><img class="bg" src="./media/top/asa.webp" alt="" loading="lazy" decoding="async" width="1800" height="1013">
   <div class="wrap">
     <div class="sh"><p class="en">WORKS</p><h2>見本</h2><p>ここに載せているのは自主制作の見本です。「ゲームの動画」だけは、実在するゲームの公開映像を編集した物です。それ以外の店名・会社名・料金などは、すべて架空です。</p></div>
 
   </div>
 
   <!-- 本物に見える3D -->
-  <div class="cg">
+  <div class="cg bgx"><img class="bg" src="./media/top/yoko.webp" alt="" loading="lazy" decoding="async" width="1800" height="1013">
     <div class="wrap cgg">
       <div class="cgt"><h3>本物に<br>見える3D</h3><p>商品の撮影はしていません。瓶の水滴も、時計の歯車も、夕暮れの家も、すべて3Dです。香水・時計・岩と絹は、最後に骨組みから完成までを見せています。</p><p class="as">苔・石・木・草・岩・椅子・家具などと、壁や床の質感には、配布されている3D素材(Poly Haven・CC0)も使っています。</p></div>
       <figure class="c1"><button type="button" class="lz" data-movie="./media/new/perfume-make-full.mp4" data-ttl="架空の香水「MORUNE」"><img src="./media/new/perfume.jpg" alt="水滴のついた香水瓶。一粒が流れ落ち、苔の上に立つ瓶の全体が見える" loading="lazy" width="864" height="1536"><video src="./media/new/perfume-make.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video><span class="pl">音ありで見る</span></button><figcaption><b>香水の広告</b>瓶と水滴は一から3Dで作り、苔や石の素材と組み合わせました。<small>銘柄は架空・9秒。背景と光には、森の360度写真を使っています。</small></figcaption></figure>
@@ -445,7 +461,7 @@ footer p{max-width:46em}
   </div>
 </section>
 
-<section class="dark" id="service">
+<section class="dark bgx" id="service"><img class="bg" src="./media/top/yoru.webp" alt="" loading="lazy" decoding="async" width="1800" height="1013">
   <div class="wrap">
     <div class="sh"><p class="en">SERVICE</p><h2>できること</h2></div>
     <div class="svc">
@@ -469,7 +485,7 @@ footer p{max-width:46em}
   </div>
 </section>
 
-<section class="white">
+<section class="white bgx"><img class="bg" src="./media/top/hiru.webp" alt="" loading="lazy" decoding="async" width="1800" height="1013">
   <div class="wrap">
     <div class="sh"><p class="en">STRENGTHS</p><h2>選ばれる理由</h2></div>
     <div class="str">
@@ -548,7 +564,7 @@ footer p{max-width:46em}
   </div>
 </section>
 
-<section id="faq">
+<section id="faq" class="bgx"><img class="bg fl" src="./media/top/asa.webp" alt="" loading="lazy" decoding="async" width="1800" height="1013">
   <div class="wrap faq">
     <div class="sh"><p class="en">FAQ</p><h2>よくある質問</h2></div>
     <details><summary>Premiere Proのプロジェクトファイルで納品できますか?</summary><p>いいえ。書き出した動画ファイル(MP4など)での納品です。画像はPSD形式(Photopea)でもお渡しできます。</p></details>
@@ -561,7 +577,7 @@ footer p{max-width:46em}
   </div>
 </section>
 
-<section class="contact" id="contact">
+<section class="contact bgx" id="contact"><img class="bg" src="./media/top/k.webp" alt="" loading="lazy" decoding="async" width="1800" height="1013">
   <div class="wrap">
     <p class="eyebrow">CONTACT</p>
     <h2><span class="ib">まずは、</span><span class="ib">お気軽にご相談ください</span></h2>
@@ -613,6 +629,8 @@ lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('x
 // スマホでは数点だけ見せて、押すと残りを出す
 document.querySelectorAll('.more').forEach(b=>{const g=document.getElementById(b.getAttribute('aria-controls'));g.classList.add('fold');b.hidden=false;
   b.addEventListener('click',()=>{g.classList.remove('fold');b.hidden=true;const n=g.querySelector('.x2 button,.x2 a');if(n)n.focus({preventScroll:true})})});
+// 後ろの壁だけ、少し遅れて動く
+if(!reduce){const h=document.querySelector('.h2x');addEventListener('scroll',()=>{if(scrollY<innerHeight*1.2)h.style.setProperty('--s',scrollY)},{passive:true})}
 </script>
 </body>
 </html>
