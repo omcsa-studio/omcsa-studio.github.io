@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>ことべに|今日は何色で話す?</title><meta name="description" content="話したいことで選ぶ、5色の口紅(架空の見本サイト)"><meta name="theme-color" content="#2a0c16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 30V14L23 4v26z' fill='%23d6402a'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/mthin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css">
+<noscript><style>.shade,.hero{position:relative!important;opacity:1!important;visibility:visible!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#tameshi">本文へ進む</a><canvas id="c" aria-hidden="true"></canvas>
+<header class="top" id="top"><a class="logo" href="#top">ことべに</a><nav aria-label="メニュー"><a href="#iro">色</a><a href="#tameshi">ためし塗り</a><a href="#naire">名入れ</a><a href="#nakami">値段</a></nav><button type="button" class="open">かご<span class="cnt" hidden>0</span></button></header>
+<main>
+<section class="stage" id="iro" data-ink="now" aria-label="5つの色"><div class="stick">
+    <div class="hero"><h1>今日は<br>何色で話す?</h1><p>ことべには、話したいことで選ぶ口紅です。<br>色は5つ。1本 3,960円。</p></div>
+    <article class="shade s0" style="--c:#d6402a;--i:#fff"><img class="st" src="img/kaki.webp" width="640" height="800" loading="lazy" alt="柿の実の口紅"><h2>柿の実</h2><p>よく通る声の色。<br>朝いちばんの、おはように。</p><small>つやあり</small></article>
+    <article class="shade s1" style="--c:#7f0e2b;--i:#fff"><img class="st" src="img/tsubaki.webp" width="640" height="800" loading="lazy" alt="夜の椿の口紅"><h2>夜の椿</h2><p>小さく言っても、<br>ちゃんと聞こえる色。</p><small>つや消し</small></article>
+    <article class="shade s2" style="--c:#f0a595;--i:#3a1016"><img class="st" src="img/momo.webp" width="640" height="800" loading="lazy" alt="桃のうぶ毛の口紅"><h2>桃のうぶ毛</h2><p>まだ言わないでおく、<br>の色。</p><small>つやあり</small></article>
+    <article class="shade s3" style="--c:#a14b37;--i:#fff"><img class="st" src="img/renga.webp" width="640" height="800" loading="lazy" alt="雨の煉瓦の口紅"><h2>雨の煉瓦</h2><p>ゆっくり話したい日の色。</p><small>つや消し</small></article>
+    <article class="shade s4" style="--c:#451433;--i:#fff"><img class="st" src="img/budou.webp" width="640" height="800" loading="lazy" alt="葡萄の皮の口紅"><h2>葡萄の皮</h2><p>きっぱり断る色。<br>そのあと、笑う。</p><small>つや消し</small></article>
+</div></section>
+
+<section class="tameshi" id="tameshi" data-ink="#3a1016"><canvas id="pad" role="img" aria-label="5色を塗り比べた見本。指やマウスで塗り足せます"></canvas>
+  <div class="tx"><h2>どの赤が<br>似合う?</h2><p>肌の色を選んで、<br>画面を指でなぞってください。</p></div>
+  <div class="ctl"><div id="hada" role="group" aria-label="肌の色"><button type="button" style="--c:#f6dccb" aria-pressed="false" aria-label="明るめ"></button><button type="button" style="--c:#e9c0a2" aria-pressed="true" aria-label="中間"></button><button type="button" style="--c:#c98f68" aria-pressed="false" aria-label="やや濃いめ"></button><button type="button" style="--c:#8a573c" aria-pressed="false" aria-label="濃いめ"></button></div><div class="dots" role="group" aria-label="塗る色"></div><button type="button" id="kesu">ふき取る</button></div>
+  <small class="nt">画面の色は、実物と少し違って見えます。</small></section>
+
+<section class="naire" id="naire" data-ink="now"><div class="in"><h2>だれの名前にする?</h2><div class="stm" aria-hidden="true"><span id="still-moji">HANA</span></div><div class="fm"><label for="moji">彫る文字(8文字まで)</label><input id="moji" maxlength="8" value="HANA" autocomplete="off" spellcheck="false"><p>打った文字が、その場で口紅に彫られます。贈る相手の名前や、自分への一言を。<br>名入れは0円。名入れありは、5日あとに送ります。</p></div></div></section>
+
+<section class="nakami" id="nakami" data-ink="#3a1016"><h2>使いきったら?<br>中身だけ。</h2><div class="two"><div class="a"><b>3,960<i>円</i></b><p>はじめての1本。<br>金属のケースつき</p><button type="button" class="put" data-t="0"><span class="nn">柿の実</span>をケースつきで入れる</button></div><div class="b"><b>2,420<i>円</i></b><p>2本目からは、中身だけ。<br>ケースは、ずっと同じ物を</p><button type="button" class="put" data-t="1"><span class="nn">柿の実</span>の中身だけを入れる</button></div></div>
+  <dl><div><dt>届く日</dt><dd>名入れなしは、平日の昼までの注文をその日に送ります。名入れありは5日あと</dd></div><div><dt>送料</dt><dd>全国 0円。郵便受けに入る箱です</dd></div><div><dt>色が違ったら</dt><dd>使ったあとでも、14日以内なら別の色と交換</dd></div><div><dt>成分</dt><dd>箱に、全部書きます</dd></div></dl></section>
+</main>
+<footer data-ink="#fff"><p class="big">で、何色で話す?</p><div class="dots" data-move role="group" aria-label="色を選ぶ"></div><p>このサイトは制作の見本です。商品・値段・会社はすべて架空で、注文はできません。 <a class="modoru" href="https://omcsa-studio.github.io/">見本の一覧へ戻る</a></p><p class="cr">口紅の立体・塗りの動きはすべて自作。文字:M PLUS 1(<a href="fonts/OFL.txt">SIL OFL</a>)/立体の部品:three.js(MIT)</p></footer>
+<a class="mihon" href="https://omcsa-studio.github.io/" aria-label="このページは制作見本です。見本の一覧へ戻る">制作見本</a>
+<div class="bar"><div class="dots" data-move role="group" aria-label="色を選ぶ"></div><p><b id="nm">柿の実</b><span id="fn">つやあり</span></p><button type="button" class="add">かごに入れる <span>3,960円</span></button></div>
+<dialog id="kago" aria-label="かご"><div><button type="button" class="x" aria-label="閉じる">閉じる</button><h2>かご</h2><ul id="list"></ul><p class="tot">合計 <b id="sum">0円</b></p><button type="button" id="buy">購入へ進む</button><p id="msg" role="status"></p></div></dialog>
+<script src="app.js" defer></script>
+</body></html>

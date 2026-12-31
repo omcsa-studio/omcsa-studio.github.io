@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>おでん 三日目|ぐつぐつ三日目</title><meta name="description" content="大根が三日目のおでん屋。カウンター9席(架空の見本サイト)"><meta name="theme-color" content="#d08a2c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23b9701f'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23f1cf8b'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/potta.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#shina">本文へ進む</a>
+<canvas id="nabe" aria-hidden="true"></canvas>
+<header class="top"><a class="logo" href="#top">おでん 三日目</a><nav aria-label="メニュー"><a href="#shina">品書き</a><a href="#mise">店のこと</a></nav><a class="cta" href="#seki">席をとる</a></header>
+<main id="top">
+<section class="hero"><h1 aria-label="ぐつぐつ三日目"></h1><p class="lead">大根に味がしみるのは、三日目です。<br>カウンター9席の、おでん屋。</p>
+  <i class="d d1" data-k="daikon"></i><i class="d d2" data-k="tamago"></i><i class="d d3" data-k="konnyaku"></i><i class="d d4" data-k="chikuwa"></i><i class="d d5" data-k="kombu"></i><i class="d d6" data-k="ganmo"></i><i class="d d7" data-k="gyusuji"></i><i class="d d8" data-k="atsuage"></i></section>
+<section class="mikka" id="mikka"><div class="stick"><i class="big" data-k="daikon" data-big></i><div class="day"><h2>一日目</h2><p>まだ、白い。火を入れて、一晩休ませる。</p></div><div class="day"><h2>二日目</h2><p>つゆが、まわりから入っていく。まだ出さない。</p></div><div class="day"><h2>三日目</h2><p>芯まで色が届いたら、店に出す。</p></div></div></section>
+<section class="shina" id="shina"><h2>おしながき</h2><ul></ul></section>
+<section class="seki" id="seki"><h2>お席</h2><form id="f" novalidate><fieldset class="cou"><legend>カウンターは9席。押して選べます</legend><div class="seats"></div></fieldset><div class="r"><fieldset><legend>日にち</legend><div class="ch" id="days"></div></fieldset><fieldset><legend>時間</legend><div class="ch"><label><input type="radio" name="t" value="17時" checked><span>17時</span></label><label><input type="radio" name="t" value="19時"><span>19時</span></label><label><input type="radio" name="t" value="21時"><span>21時</span></label></div></fieldset></div><div class="g"><label>お名前<input name="n" autocomplete="name"><em></em></label><label>電話<input name="c" inputmode="tel" autocomplete="tel"><em></em></label></div><p class="tori" id="tori">具を選んでおくと、着いた時にお皿で待っています。</p><button>席をとる</button><p class="done" role="status"></p></form></section>
+<section class="mise" id="mise"><h2>店のこと</h2><div class="tate"><p><b>開く時間</b>夕方の五時から、夜十一時まで。鍋が空になったら、おしまいです。</p><p><b>休み</b>日曜と月曜。月曜は、大根をむく日です。</p><p><b>ひとりの方へ</b>半分の席は、ひとりのお客さんです。本を読んでいても、大丈夫。</p><p><b>からし</b>毎日、練りたて。つけすぎると、泣きます。</p><p><b>場所</b>駅の南口から三分。白いのれんに、墨で「三」。</p></div></section>
+</main>
+<a class="mihon" href="https://omcsa-studio.github.io/" aria-label="このページは制作見本です。見本の一覧へ戻る">制作見本</a>
+<div class="bowl" hidden><div class="o" aria-hidden="true"></div><p><b id="cnt">0つ</b><span id="sum">0円</span></p><button type="button" id="undo">もどす</button><a href="#seki">席をとる</a></div>
+<footer><p><b>おでん 三日目</b>火〜土 17:00〜23:00</p><p>このサイトは制作の見本です。店・品・値段・場所はすべて架空で、予約は送信されません。 <a class="modoru" href="https://omcsa-studio.github.io/">見本の一覧へ戻る</a></p><p class="cr">鍋・つゆ・具の絵は、写真を使わず、すべてコードで描いた自作。文字:Potta One・Klee One(<a href="fonts/OFL.txt">SIL OFL</a>)/描画の部品:three.js(MIT)</p></footer>
+<script src="app.js" defer></script>
+</body></html>

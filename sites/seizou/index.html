@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>小数点精機|小数点の、下の仕事。</title><meta name="description" content="1個から作る、小さな金属部品の工場(架空の見本サイト)"><meta name="theme-color" content="#cfd5d8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314191c'/%3E%3Ccircle cx='10' cy='23' r='4' fill='%23ff2f9a'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/seedb.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#nedan">本文へ進む</a>
+<header class="top"><a class="logo" href="#zoom">小数点精機</a><nav aria-label="メニュー"><a href="#kami">精度</a><a href="#nedan">値段と日数</a><a href="#dekiru">作れる物</a></nav><a class="cta" href="#okuru">図面を送る</a></header>
+<main>
+<section id="zoom"><div class="stick"><canvas id="c" aria-hidden="true"></canvas>
+  <div class="cap on"><h1>小数点の、<br>下の仕事。</h1><p>いま見えているのは、直径1.6ミリの軸の先です。</p></div>
+  <div class="cap"><h2>1周で<br>0.02ミリ。</h2><p>刃が進む幅です。輪の1本1本が、削った跡。</p></div>
+  <div class="cap"><h2>歯の高さ<br>0.5ミリ。</h2><p>シャープ芯の太さと同じ。これでも、かみ合わせて回します。</p></div>
+  <div class="cap"><h2>歯車5つ。<br>同時に回る。</h2><p>速い回転を、ゆっくりで強い力に変えます。</p></div>
+  <div class="cap"><h2>卵は<br>割れない。</h2><p>ロボットの指が動く時、中で小さな部品が働いています。</p></div>
+  <div class="rule" role="slider" tabindex="0" aria-label="倍率" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><canvas aria-hidden="true"></canvas><b><i id="mag">1000</i>倍</b><span id="mm">画面のたて 0.21ミリ</span></div>
+</div></section>
+
+<section id="kami"><h2>髪の毛の<br>8分の1。</h2><div class="hair"><canvas aria-hidden="true"></canvas><div class="cuts" aria-hidden="true"></div></div><p><b>0.01ミリ</b>髪の毛の太さは、およそ0.08ミリ。いちばんきびしい図面では、この1切れの幅に寸法をおさめます。</p></section>
+
+<section id="nedan"><h2>±0.01で、<br>いくらか。</h2><div class="cfg"><canvas id="s" aria-hidden="true"></canvas><form id="q"><fieldset><legend>材料</legend><div class="ch"><label><input type="radio" name="m" value="0" checked><span>真ちゅう</span></label><label><input type="radio" name="m" value="1"><span>ステンレス</span></label><label><input type="radio" name="m" value="2"><span>チタン</span></label><label><input type="radio" name="m" value="3"><span>アルミ</span></label></div></fieldset><fieldset><legend>許せるずれ</legend><div class="ch"><label><input type="radio" name="t" value="0"><span>±0.05</span></label><label><input type="radio" name="t" value="1" checked><span>±0.01</span></label><label><input type="radio" name="t" value="2"><span>±0.005</span></label></div></fieldset><label class="n">個数<output id="no">1個</output><input type="range" name="n" min="0" max="6" step="1" value="0" aria-valuetext="1個"></label>
+  <div class="out" aria-live="polite"><p><small>1個あたり</small><b id="yen">0</b>円</p><p><small>出荷まで</small><b id="day">0</b>日</p></div><p class="nt" id="nt"></p></form></div></section>
+
+<section id="dekiru"><h2>作れる物</h2><dl><div><dt>大きさ</dt><dd>直径0.3ミリから、32ミリまで</dd></div><div><dt>形</dt><dd>軸、歯車、ねじ、ノズル、段つきの筒</dd></div><div><dt>材料</dt><dd>真ちゅう、ステンレス、チタン、アルミ、樹脂</dd></div><div><dt>数</dt><dd>1個から、月に1万個まで</dd></div><div><dt>図面</dt><dd>手描き、紙、PDF、DXF、STEP</dd></div><div><dt>検査</dt><dd>全部の寸法を測った表をつけます</dd></div></dl></section>
+
+<section id="okuru"><h2>手描きで<br>足りる。</h2><form id="f" novalidate><label class="drop" id="drop"><input type="file" name="d" accept=".pdf,.dxf,.step,.stp,.png,.jpg,.jpeg"><span id="dn"><b>図面を、ここに置く</b>押して選ぶこともできます</span></label><div class="g"><label>お名前<input name="n" autocomplete="name"><em></em></label><label>メール<input name="c" type="email" autocomplete="email"><em></em></label></div><label>ひとこと<input name="h" placeholder="例:回すと音がするので、直したい"></label><button>図面を送る</button><p class="done" role="status"></p></form></section>
+</main>
+<footer><p><b>小数点精機</b>平日 8:30〜17:30</p><p>このサイトは制作の見本です。会社・部品・値段・日数はすべて架空で、図面と入力した内容は送信されません。 <a class="modoru" href="https://omcsa-studio.github.io/">見本の一覧へ戻る</a></p><p class="cr">部品・指・卵の立体と、髪の毛の絵は、すべてコードで作った自作。文字:LINE Seed JP(<a href="fonts/OFL.txt">SIL OFL</a>)/立体の部品:three.js(MIT)</p></footer>
+<a class="mihon" href="https://omcsa-studio.github.io/" aria-label="このページは制作見本です。見本の一覧へ戻る">制作見本</a>
+<script src="app.js" defer></script>
+</body></html>
