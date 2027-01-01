@@ -86,9 +86,9 @@ section{padding:clamp(64px,9vw,110px) 0}
 @media (max-width:860px){.svc{grid-template-columns:1fr}}
 
 /* works */
-.sub-h{font-size:18px;font-weight:900;margin:44px 0 16px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sub-h{font-size:clamp(25px,3.2vw,38px);line-height:1.35;font-weight:900;margin:44px 0 22px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .sub-h:first-of-type{margin-top:0}
-.sub-h span{font-size:13px;font-weight:500;color:var(--sub)}
+.sub-h span{font-size:15px;font-weight:500;color:var(--sub)}
 .vids{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .vid{margin:0}
 .vid .f{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#111}
@@ -195,7 +195,7 @@ section{padding:clamp(64px,9vw,110px) 0}
 .webs.old{grid-template-columns:repeat(6,1fr);gap:14px}
 .webs.old p{font-size:13px;line-height:1.5}.webs.old p span{display:block;margin:0;font-size:12px}
 .webs.old .t{border-radius:8px}
-#works .sub-h{margin-top:72px}
+#works .sub-h{margin-top:clamp(72px,8vw,104px)}
 #vb video{max-width:92vw;max-height:84vh;border-radius:6px;background:#000}
 @media (max-width:860px){
   .grh{grid-template-columns:1fr;margin-bottom:20px}
@@ -331,6 +331,27 @@ footer p{max-width:46em}
 .h2x .phone{border-color:#0b1422;box-shadow:-26px 34px 44px -8px rgba(3,7,14,.62),0 2px 3px rgba(0,0,0,.5)}
 @media (max-width:860px){.h2x .bg{inset:auto 0 -6%;height:64%;object-position:74% 0;-webkit-mask-image:linear-gradient(transparent,#000 34%);mask-image:linear-gradient(transparent,#000 34%)}}
 @media (prefers-reduced-motion:reduce){.h2x .bg{transform:none}}
+
+/* 実写の広告から下:空いた所だけに、日ざしを当てる。文字と絵の上には通さない */
+.hi{--ed:max(var(--gut),calc((100vw - 1180px)/2 + var(--gut)));position:relative;isolation:isolate;padding-bottom:clamp(64px,9vw,110px)}
+#works:has(.hi){padding-bottom:0}
+.hi>.gr:first-of-type{margin-top:0;padding-top:clamp(96px,12vw,170px)}
+.dk{position:relative;z-index:-1;pointer-events:none}
+.hk{position:absolute}
+.cfw{align-items:stretch}.cfw .grh,.gmt{display:flex;flex-direction:column}.gmw{align-items:stretch}.cfw .grh{align-items:stretch;gap:0}
+.cfw .dk,.gmt .dk{flex:1 1 0;min-height:60px;margin-top:-84px}
+.hk{top:0;bottom:6px;right:calc(var(--ed)*-1);width:min(58vw,900px);background:no-repeat 100% 0/100% auto;-webkit-mask-image:linear-gradient(transparent,#000 30%,#000 58%,transparent);mask-image:linear-gradient(transparent,#000 30%,#000 58%,transparent)}
+.hk.l{right:auto;left:calc(var(--ed)*-1 - 2px);transform:scaleX(-1)}
+.ha{background-image:url(./media/shita/ha.webp)}.mado{background-image:url(./media/shita/mado.webp)}.sudare{background-image:url(./media/shita/sudare.webp)}
+.hi .grh.up{position:relative}.up .dk{position:absolute;left:0;right:0;bottom:100%;height:clamp(130px,14vw,190px)}
+.hi .gr:has(.up){margin-top:clamp(170px,18vw,250px)}
+.dk.b{height:clamp(130px,14vw,200px);margin-top:20px}#works .dk.b+.sub-h{margin-top:0}
+.up .hk,.b .hk{top:0;bottom:0;width:min(46vw,640px)}
+@media(max-width:860px){.cfw .dk,.gmt .dk{flex:none;height:150px;margin-top:0}.gmt .dk{margin-top:-10px}.hk,.up .hk,.b .hk{width:78vw}.up .hk,.b .hk{bottom:12px}}
+/* 光:下へ行くほど、朝から夕方へ */
+.hi{--sub:#4d5464;background:linear-gradient(#f6f4ef,#f4ebdc 12%,#f1e2cd 45%,#efdac6 78%,#edd3bf)}
+.hi .vid a{color:#a02f0c}
+.yu{--sub:#4d5464;background:linear-gradient(#edd3bf,#e6c3b0)}.yu .sh .en{color:#a02f0c}
 </style>
 </head>
 <body>
@@ -381,10 +402,11 @@ footer p{max-width:46em}
     </div>
   </div>
 
+  <div class="hi">
   <!-- 実写の広告 -->
   <div class="wrap gr">
     <div class="cfw">
-      <div class="grh"><h3>実写の広告</h3><p>同じ本編で、出だしだけを変えた3本です。どの出だしが見られるかを比べる時の作り方です。</p><p class="n">コーヒー定期便(架空のブランド)・19秒。映像は商用で使える素材サイトの実写で、構成・文字・編集・音を作りました。</p></div>
+      <div class="grh"><div class="dk" aria-hidden="true"><i class="hk ha l"></i></div><h3>実写の広告</h3><p>同じ本編で、出だしだけを変えた3本です。どの出だしが見られるかを比べる時の作り方です。</p><p class="n">コーヒー定期便(架空のブランド)・19秒。映像は商用で使える素材サイトの実写で、構成・文字・編集・音を作りました。</p></div>
       <div class="cfs">
         <figure class="cof"><button type="button" class="lz" data-movie="./media/new/coffee-a-full.mp4" data-ttl="コーヒー定期便の広告(架空のブランド)"><img src="./media/new/coffee-a.jpg" alt="コーヒー定期便の広告動画。出だしの言葉は「そのコーヒー、焙煎から何日目?」" loading="lazy" width="540" height="960"><video src="./media/new/coffee-a.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video><span class="pl">音ありで見る</span></button><figcaption>そのコーヒー、焙煎から何日目?</figcaption></figure>
         <figure class="cof"><button type="button" class="lz" data-movie="./media/new/coffee-b-full.mp4" data-ttl="コーヒー定期便の広告(架空のブランド)"><img src="./media/new/coffee-b.jpg" alt="コーヒー定期便の広告動画。出だしの言葉は「コーヒー好きほど、豆の鮮度で選んでる。」" loading="lazy" width="540" height="960"><video src="./media/new/coffee-b.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video><span class="pl">音ありで見る</span></button><figcaption>コーヒー好きほど、豆の鮮度で選んでる。</figcaption></figure>
@@ -397,7 +419,7 @@ footer p{max-width:46em}
   <div class="wrap gr" id="game">
     <div class="gmw">
       <figure class="gmf"><button type="button" class="lz" data-movie="./media/new/game-full.mp4" data-ttl="ゲーム映像の編集見本(SPINE・Nekki)"><img src="./media/new/game.jpg" alt="赤い髪の主人公がこちらを見る。左に赤い字で「次。」" loading="lazy" width="720" height="1280"><video src="./media/new/game.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video><span class="pl">音ありで見る</span></button></figure>
-      <div class="gmt"><h3>ゲームの動画</h3><p>横長の公開映像を、縦の28秒に組み直しました。筋は「十発で、終わらせる」。当たる瞬間に音と場面の切りかわりを合わせ、数えた数を壁に吹きつけています。</p><p class="n">強い光と、速い切りかえがあります。</p>
+      <div class="gmt"><div class="dk" aria-hidden="true"><i class="hk mado"></i></div><h3>ゲームの動画</h3><p>横長の公開映像を、縦の28秒に組み直しました。筋は「十発で、終わらせる」。当たる瞬間に音と場面の切りかわりを合わせ、数えた数を壁に吹きつけています。</p><p class="n">強い光と、速い切りかえがあります。</p>
         <ul><li>縦の画面に合わせて、カメラの動きと傾きを作り直し</li><li>コマの間を補って、速さを細かく変化</li><li>人の後ろに入る日本語の文字</li><li>曲と効果音は、すべて差しかえ</li></ul>
         <p class="n">実在するゲームの、公開されている映像を使った自主制作の編集見本です。開発中の映像をふくみます。ゲーム会社から依頼された仕事ではありません。<br>映像:SPINE(Nekki)「<a href="https://commons.wikimedia.org/wiki/File:SPINE_Gameplay_Trailer_-_Bosses_%26_Parkour_Reveal.webm" target="_blank" rel="noopener">SPINE Gameplay Trailer - Bosses &amp; Parkour Reveal</a>」「<a href="https://commons.wikimedia.org/wiki/File:SPINE_%E2%80%94_Official_Announcement_Trailer.webm" target="_blank" rel="noopener">SPINE — Official Announcement Trailer</a>」/<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" target="_blank" rel="noopener">CC BY 3.0</a>。変えた所:切り出し、並べかえ、縦の構図、速さ、色、文字、曲と効果音。</p></div>
     </div>
@@ -406,7 +428,7 @@ footer p{max-width:46em}
   <!-- 3Dの説明動画 -->
   <div class="wrap gr">
     <div class="gmw rv">
-      <div class="gmt"><h3>3Dの説明動画</h3><p>カメラが入れない所や、まだ無い物を見せる時に。</p>
+      <div class="gmt"><div class="dk" aria-hidden="true"><i class="hk sudare l"></i></div><h3>3Dの説明動画</h3><p>カメラが入れない所や、まだ無い物を見せる時に。</p>
         <ul><li>機械や設備の、中のしくみ</li><li>電気や水など、目に見えない流れ</li><li>まだ建っていない建物や、作る前の商品</li></ul>
         <p class="n"><b>見本:停電でもつく灯りのしくみ</b><br>ふたを開けて、電気の流れを色で見せます。</p></div>
       <figure class="gmf"><div class="lz"><img src="./media/new/setsumei-akari.jpg" alt="出口の灯りのふたが開き、中の電池と電気の流れが見える場面" loading="lazy" width="540" height="960"><video src="./media/new/setsumei-akari.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div></figure>
@@ -415,7 +437,7 @@ footer p{max-width:46em}
 
   <!-- ホームページ -->
   <div class="wrap gr">
-    <div class="grh"><h3>ホームページ</h3><p>流れているのは、実際のページを動かした画面です。押すと実物が開きます。会社とお店はすべて架空です。</p></div>
+    <div class="grh up"><div class="dk" aria-hidden="true"><i class="hk ha"></i></div><h3>ホームページ</h3><p>流れているのは、実際のページを動かした画面です。押すと実物が開きます。会社とお店はすべて架空です。</p></div>
     <div class="s4t">
       <article class="st"><a href="./sites/onsen/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-onsen.jpg" alt="しずり庵のページをさわっている画面" loading="lazy" width="720" height="1280"><video src="./media/new/site-onsen.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>しずり庵<small>温泉宿</small></h4><p>太陽を動かすと、部屋と露天風呂が朝から夜へ変わります。</p><span class="op">実物をさわる</span></a></article>
       <article class="st"><a href="./sites/hanten/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-hanten.jpg" alt="せなか屋のページをさわっている画面" loading="lazy" width="720" height="1280"><video src="./media/new/site-hanten.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>せなか屋<small>半纏の店</small></h4><p>3Dの半纏を手に取って、くるっと回して背中の絵を見られます。</p><span class="op">実物をさわる</span></a></article>
@@ -430,7 +452,7 @@ footer p{max-width:46em}
       <article class="st "><a href="./sites/oden/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-oden.jpg" alt="おでん 三日目のページの画面" loading="lazy" width="960" height="540"><video src="./media/new/site-oden.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>おでん 三日目<small>おでん屋</small></h4><p>下へ送るほど、大根に味がしみます。写真は使わず、コードで描いた絵です。</p><span class="op">実物を開く</span></a></article>
       <article class="st "><a href="./sites/clinic/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-clinic.jpg" alt="ひとふでのページの画面" loading="lazy" width="960" height="540"><video src="./media/new/site-clinic.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>ひとふで<small>内科・小児科</small></h4><p>1本のクレヨンの線が、来る前から帰るまでを描きます。</p><span class="op">実物を開く</span></a></article>
     </div>
-    <h3 class="sub-h">ほかのホームページ・LP<span>落ち着いた作りの見本です。タップすると開きます。</span></h3>
+    <div class="dk b" aria-hidden="true"><i class="hk mado"></i></div><h3 class="sub-h">ほかのホームページ・LP<span>落ち着いた作りの見本です。タップすると開きます。</span></h3>
     <div class="webs old">
       <a class="web" href="./house/" target="_blank" rel="noopener"><div class="t"><img src="./works/house.jpg" alt="" loading="lazy"></div><p>工務店<span>ホームページ</span></p></a>
       <a class="web" href="./tax/" target="_blank" rel="noopener"><div class="t"><img src="./works/tax.jpg" alt="" loading="lazy"></div><p>税理士事務所<span>ホームページ</span></p></a>
@@ -441,7 +463,7 @@ footer p{max-width:46em}
     </div>
     <p class="small">ほかの業種の見本(旅館・ラーメン店・パン屋・花屋・ピラティススタジオなど)もご用意しています。</p>
 
-    <h3 class="sub-h">広告バナー・SNS画像・フライヤー<span>画像をタップすると大きく見られます。</span></h3>
+    <div class="dk b" aria-hidden="true"><i class="hk sudare"></i></div><h3 class="sub-h"><b>広告バナー・SNS画像・<b class="ib">フライヤー</b></b><span>画像をタップすると大きく見られます。</span></h3>
     <div class="imgs" id="more-img">
       <figure class="im s4 sq"><button type="button" data-full="img/01-salon.jpg"><img src="img/01-salon.jpg" alt="美容室の広告バナー(1080×1080)" loading="lazy" width="1080" height="1080"></button><figcaption><b>美容室</b> 1080×1080</figcaption></figure>
       <figure class="im s4 sq"><button type="button" data-full="img/03-ramen.jpg"><img src="img/03-ramen.jpg" alt="ラーメン店の広告バナー(1080×1080)" loading="lazy" width="1080" height="1080"></button><figcaption><b>飲食</b> 1080×1080</figcaption></figure>
@@ -455,7 +477,7 @@ footer p{max-width:46em}
     </div>
     <button class="more" type="button" aria-controls="more-img" hidden>もっと見る(あと6点)</button>
 
-    <h3 class="sub-h">ほかの動画<span>縦型 9:16・15〜35秒。ここでは音なしで流れます。</span></h3>
+    <div class="dk b" aria-hidden="true"><i class="hk ha"></i></div><h3 class="sub-h">ほかの動画<span>縦型 9:16・15〜35秒。ここでは音なしで流れます。</span></h3>
     <div class="vids" id="more-vid">
       <figure class="vid"><div class="f lz"><img src="./media/pilates.jpg" alt="" loading="lazy"><video src="./media/pilates.mp4" muted loop playsinline preload="none" data-auto aria-label="ピラティススタジオの広告動画"></video></div><figcaption>ピラティススタジオの広告<br><a href="https://youtube.com/shorts/WEC7AKjEpbA" target="_blank" rel="noopener">▶ 音ありで見る</a></figcaption></figure>
       <figure class="vid"><div class="f lz"><img src="./media/gym.jpg" alt="" loading="lazy"><video src="./media/gym.mp4" muted loop playsinline preload="none" data-auto aria-label="ジムの広告動画"></video></div><figcaption>ジムの広告<br><a href="https://youtube.com/shorts/sTiiwXWG-rE" target="_blank" rel="noopener">▶ 音ありで見る</a></figcaption></figure>
@@ -465,9 +487,10 @@ footer p{max-width:46em}
     </div>
     <button class="more" type="button" aria-controls="more-vid" hidden>もっと見る(あと3本)</button>
   </div>
+  </div>
 </section>
 
-<section>
+<section class="yu">
   <div class="wrap">
     <div class="sh"><p class="en">CASES</p><h2><span class="ib">こんなときに、</span><span class="ib">お使いください</span></h2></div>
     <div class="cards">
