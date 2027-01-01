@@ -1,0 +1,38 @@
+@font-face{font-family:Z;src:url(fonts/Z.woff2) format("woff2");font-display:swap}
+@font-face{font-family:S;src:url(fonts/suru.woff2) format("woff2");font-display:swap}
+@font-face{font-family:B;src:url(fonts/biz4.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:B;src:url(fonts/biz7.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden}
+:root{--kabe:#cddb9f;--k:#17201a;--ink:#ff3d1c}
+body{font:400 16px/1.75 B,"Hiragino Sans",sans-serif;color:var(--k);background:var(--kabe);-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+.yomu{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}#c.g{cursor:grabbing}
+#tome{position:fixed;inset:0;overflow:hidden;background:var(--kabe);z-index:1;pointer-events:none;transition:opacity .3s,visibility 0s .3s}#tome img{position:absolute;display:block;max-width:none;width:auto;transform:translateX(-50%)}.dekita #tome{opacity:0;visibility:hidden}
+header{position:fixed;inset:0 0 auto;display:flex;align-items:center;gap:18px;padding:22px 40px;pointer-events:none;z-index:3}header>*{pointer-events:auto}
+.logo{font:400 26px/1 Z,serif;letter-spacing:.04em;white-space:nowrap}header p{font-size:14px;white-space:nowrap}.su{margin-left:auto;font-size:14px;font-weight:700;display:flex;align-items:center;gap:10px;white-space:nowrap}.su b{min-width:30px;height:30px;line-height:30px;border-radius:15px;background:var(--k);color:#fff;text-align:center;padding:0 8px}
+#ui,#dekita{position:fixed;z-index:2;transition:opacity .4s,transform .6s cubic-bezier(.2,.8,.2,1)}
+#ui{left:40px;bottom:56px;width:min(440px,40vw)}.yo{margin-bottom:18px}
+.gyo{display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:center;margin-bottom:16px}.gyo>label{grid-column:1/-1;font-weight:700;font-size:15px;display:flex;gap:12px;align-items:baseline}.gyo small{font-weight:400;font-size:13px}
+#moji{font:400 28px/1.2 S,"Hiragino Mincho ProN","Yu Mincho",serif;height:58px;width:100%;min-width:0;border:2px solid var(--k);border-radius:4px;background:#f8f3e4;color:var(--k);padding:0 14px;letter-spacing:.06em}
+fieldset{border:0;padding:0;display:flex;gap:4px}fieldset label{display:grid;justify-items:center;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;min-width:44px;gap:3px}fieldset input{position:absolute;opacity:0;pointer-events:none}fieldset i{width:34px;height:34px;border-radius:50%;background:var(--c);border:3px solid var(--kabe);box-shadow:0 0 0 0 var(--k);transition:box-shadow .2s}fieldset input:checked+i{box-shadow:0 0 0 2.5px var(--k)}fieldset input:focus-visible+i{outline:3px solid var(--k);outline-offset:5px}
+.kuro,.waku{min-height:58px;padding:0 32px;font-weight:700;font-size:17px;border-radius:4px;white-space:nowrap;transition:transform .15s}.kuro{background:var(--k);color:#fbf7ea}.waku{border:2px solid var(--k)}.kuro:active,.waku:active{transform:translateY(2px)}
+#osu{width:100%}
+#dekita{right:max(40px,6vw);top:50%;width:min(380px,34vw);transform:translate(24px,-50%);opacity:0;pointer-events:none}.deki #dekita{opacity:1;transform:translate(0,-50%);pointer-events:auto}.deki #ui{opacity:0;transform:translateY(16px);pointer-events:none}
+h2{font:400 clamp(40px,4.4vw,62px)/1.15 Z,serif;margin-bottom:12px}.bt{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.bt>*{flex:1}.ne{border-top:2px solid var(--k);padding-top:12px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}.ne b{font-size:22px;white-space:nowrap}
+.chu{position:fixed;left:40px;bottom:14px;font-size:12px;z-index:2}
+@media(max-width:820px){header{padding:14px 20px;gap:12px}.logo{font-size:22px}header p{font-size:12px}.su{font-size:12px}.su b{min-width:26px;height:26px;line-height:26px}
+ #ui{left:20px;right:20px;bottom:38px;width:auto}.yo{display:none}.gyo{gap:4px 12px;margin-bottom:12px}.gyo>label{font-size:14px}#moji{height:52px;font-size:25px}.kuro,.waku{min-height:54px;padding:0 14px;font-size:16px}
+ #dekita{left:20px;right:20px;top:auto;bottom:44px;width:auto;transform:translateY(24px)}.deki #dekita{transform:none}h2{font-size:38px;margin-bottom:4px}.bt{margin:14px 0}.chu{left:20px;bottom:10px;font-size:11px}}
+@media(max-width:359px){#moji{font-size:21px;padding:0 9px}header p{display:none}fieldset label{min-width:38px}fieldset i{width:30px;height:30px}.chu{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
+@media(max-height:519px) and (min-aspect-ratio:1/1){.yo,#dekita>h2+p{display:none}#ui{bottom:38px}#moji{height:46px;font-size:22px}.kuro,.waku{min-height:46px;padding:0 12px;font-size:15px}.gyo{margin-bottom:10px}h2{font-size:32px}.bt{margin:12px 0}.ne{font-size:14px}.ne b{font-size:18px}#dekita{right:40px;top:54%}}
+
+/* 見本の一覧へ戻る・動きを出せない時の知らせ */
+.chu{display:flex;align-items:center;gap:18px;z-index:2}.chu span{word-break:keep-all}.modoru{padding-block:12px;margin-block:-12px;text-decoration:underline;text-underline-offset:.3em;white-space:nowrap}
+#dame{position:fixed;left:50%;top:74px;transform:translateX(-50%);z-index:6;background:var(--k);color:#fbf7ea;padding:12px 20px;font-size:15px;line-height:1.6;width:max-content;max-width:calc(100% - 32px)}#dame[hidden]{display:none}#dame.mou{animation:mou .5s}@keyframes mou{40%{transform:translateX(-50%) scale(1.05)}}
+@media(max-width:820px) and (max-aspect-ratio:95/100){.chu{left:20px;right:20px;bottom:3px;min-height:44px;justify-content:space-between;gap:12px}.chu span{text-wrap:balance;line-height:1.45}}
+@media(max-width:820px) and (max-aspect-ratio:95/100){#ui{bottom:52px}#dekita{bottom:54px}}
+#dame{top:auto;bottom:18px;left:46%}@media(max-width:820px) and (max-aspect-ratio:95/100){#dame{left:16px;transform:none;animation:none;bottom:236px;font-size:12px;padding:8px 12px}}@media(max-height:519px) and (min-aspect-ratio:1/1){#dame{top:auto;bottom:6px;left:69%;font-size:12px;padding:8px 12px}}
+@media(max-height:690px) and (min-aspect-ratio:95/100){#ui .yo{display:none}}

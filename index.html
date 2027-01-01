@@ -177,6 +177,14 @@ section{padding:clamp(64px,9vw,110px) 0}
 .st:nth-child(n+4){grid-column:span 2}
 .st>a{display:block;text-decoration:none}
 .st .v{aspect-ratio:16/9;border-radius:6px;background:#d9d6cd;box-shadow:0 1px 0 rgba(15,27,45,.08),0 14px 34px -14px rgba(15,27,45,.35)}
+.yo{margin:0}
+.yo button{all:unset;display:block;cursor:pointer;width:100%;position:relative;overflow:hidden;box-sizing:border-box;aspect-ratio:16/9;border-radius:6px;background:#0d1119}
+.yo button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.yo figcaption{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8px 40px;align-items:baseline;margin-top:18px}
+.yo figcaption b{font-size:clamp(24px,3vw,36px);font-weight:900;line-height:1.3}
+.yo figcaption span{font-size:15px;color:var(--sub);line-height:1.8}
+.s4t{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-bottom:clamp(44px,5vw,68px)}
+.s4t .st{grid-column:auto}.s4t .st .v{aspect-ratio:9/16}
 .st h4{font-size:21px;font-weight:900;line-height:1.4;margin-top:16px}
 .st.big h4{font-size:clamp(22px,2.6vw,30px)}
 .st h4 small{font-size:13px;font-weight:500;color:var(--sub);margin-left:10px}
@@ -200,6 +208,9 @@ section{padding:clamp(64px,9vw,110px) 0}
   .cfs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(var(--gut)*-1);padding:0 var(--gut) 8px;scroll-padding:0 var(--gut)}
   .cof{flex:0 0 64%;scroll-snap-align:start}
   .exp,.exp:has(>figure:only-of-type){grid-template-columns:minmax(0,1fr);gap:36px}
+  .yo{margin:0 calc(var(--gut)*-1)}.yo button{aspect-ratio:9/16;border-radius:0}.yo figcaption{grid-template-columns:1fr;padding:0 var(--gut)}
+  .s4t{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-left:calc(var(--gut)*-1);margin-right:calc(var(--gut)*-1);padding:0 var(--gut) 8px;scroll-padding:0 var(--gut)}
+  .s4t .st{flex:0 0 68%;scroll-snap-align:start}
   .sts{gap:40px 0}.st,.st.big,.st:nth-child(n+4){grid-column:1/-1}
   .webs.old{grid-template-columns:repeat(3,1fr);gap:12px}
 }
@@ -354,7 +365,7 @@ footer p{max-width:46em}
 <section id="works" class="bgx"><img class="bg" src="./media/top/asa.webp" alt="" loading="lazy" decoding="async" width="1800" height="1013">
   <div class="wrap">
     <div class="sh"><p class="en">WORKS</p><h2>見本</h2><p>ここに載せているのは自主制作の見本です。「ゲームの動画」だけは、実在するゲームの公開映像を編集した物です。それ以外の店名・会社名・料金などは、すべて架空です。</p></div>
-
+    <figure class="yo"><button type="button" class="lz" data-movie="./media/new/yoroi-full.mp4" data-movie-t="./media/new/yoroi-t-full.mp4" data-ttl="短い3D映画「空の鎧」"><picture><source media="(max-width:860px)" srcset="./media/new/yoroi-t.jpg"><img src="./media/new/yoroi.jpg" alt="夜の鳥居の前に立つ、鉄の面と兜の鎧" width="1600" height="900"></picture><video muted loop playsinline preload="none" data-auto aria-hidden="true"><source media="(max-width:860px)" src="./media/new/yoroi-t.mp4" type="video/mp4"><source src="./media/new/yoroi.mp4" type="video/mp4"></video><span class="pl">音ありで見る</span></button><figcaption><b>短い3D映画「空の鎧」</b><span>灯籠の水辺を歩く鎧。その中には、だれもいません。面の奥から無数の蝶が飛び立ち、鎧は水に沈んでいきます。鎧も鳥居も水も蝶も、音まで、一から作りました。</span></figcaption></figure>
   </div>
 
   <!-- 本物に見える3D -->
@@ -405,6 +416,12 @@ footer p{max-width:46em}
   <!-- ホームページ -->
   <div class="wrap gr">
     <div class="grh"><h3>ホームページ</h3><p>流れているのは、実際のページを動かした画面です。押すと実物が開きます。会社とお店はすべて架空です。</p></div>
+    <div class="s4t">
+      <article class="st"><a href="./sites/onsen/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-onsen.jpg" alt="しずり庵のページをさわっている画面" loading="lazy" width="720" height="1280"><video src="./media/new/site-onsen.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>しずり庵<small>温泉宿</small></h4><p>太陽を動かすと、部屋と露天風呂が朝から夜へ変わります。</p><span class="op">実物をさわる</span></a></article>
+      <article class="st"><a href="./sites/hanten/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-hanten.jpg" alt="せなか屋のページをさわっている画面" loading="lazy" width="720" height="1280"><video src="./media/new/site-hanten.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>せなか屋<small>半纏の店</small></h4><p>3Dの半纏を手に取って、くるっと回して背中の絵を見られます。</p><span class="op">実物をさわる</span></a></article>
+      <article class="st"><a href="./sites/insatsu/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-insatsu.jpg" alt="ひとおし印刷のページをさわっている画面" loading="lazy" width="720" height="1280"><video src="./media/new/site-insatsu.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>ひとおし印刷<small>名刺の印刷</small></h4><p>好きな文字を入れて取っ手を下げると、名刺が刷れます。</p><span class="op">実物をさわる</span></a></article>
+      <article class="st"><a href="./sites/seibi/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-seibi.jpg" alt="カラリ自動車整備のページをさわっている画面" loading="lazy" width="720" height="1280"><video src="./media/new/site-seibi.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>カラリ自動車整備<small>車の整備</small></h4><p>軽トラが部品に分かれ、押すと説明が出ます。</p><span class="op">実物をさわる</span></a></article>
+    </div>
     <div class="sts">
       <article class="st big"><a href="./sites/seizou/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-seizou.jpg" alt="小数点精機のページの画面" loading="lazy" width="960" height="540"><video src="./media/new/site-seizou.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>小数点精機<small>精密部品の会社</small></h4><p>1000倍の削り目から、卵をつまむロボットの指まで。歯車も指も3Dです。</p><span class="op">実物を開く</span></a></article>
       <article class="st "><a href="./sites/koumuten/" target="_blank" rel="noopener"><div class="v lz"><img src="./media/new/site-koumuten.jpg" alt="杣ノ木工務店のページの画面" loading="lazy" width="960" height="540"><video src="./media/new/site-koumuten.mp4" muted loop playsinline preload="none" data-auto aria-hidden="true"></video></div><h4>杣ノ木工務店<small>平屋の工務店</small></h4><p>石、柱、梁、屋根。下へ送ると、3Dの家が1軒建ちます。</p><span class="op">実物を開く</span></a></article>
@@ -537,7 +554,7 @@ footer p{max-width:46em}
       <li>月額パックは、前の月の終わりまでに本数を決めてください。使わなかった本数は翌月に1か月だけ持ち越せます。</li>
       <li>お支払いは、前金50%・納品後50%の請求書払い(銀行振込)です。前金のご入金を確認してから制作を始めます。月額パックは、2か月目から月末締め・翌月末払いにも対応します。初回お試しなどの小さなご依頼は、全額前払いです。</li>
       <li>撮影・現地での作業・ナレーション収録は対象外です(ご相談ください)。</li>
-      <li>3Dの動画と、動きの多いホームページ(ホームページの見本の、大きい6つのような物)は、内容に合わせて別にお見積もりします。</li>
+      <li>3Dの動画と、動きの多いホームページ(ホームページの見本の、大きい10個のような物)は、内容に合わせて別にお見積もりします。</li>
     </ul>
   </div>
 </section>
@@ -618,7 +635,7 @@ const rest=()=>vids.forEach(v=>v.pause()),back=()=>{if(!big())seen.forEach(run)}
 document.querySelectorAll('.lz video').forEach(v=>v.addEventListener('playing',()=>v.classList.add('on'),{once:true}));
 // 押したら、音ありで大きく見る(閉じたら止める)
 const vb=document.getElementById('vb'),vbv=vb.querySelector('video'),vbp=vb.querySelector('p');
-document.querySelectorAll('[data-movie]').forEach(b=>b.addEventListener('click',()=>{vbv.src=b.dataset.movie;vbp.textContent=b.dataset.ttl;vb.showModal();rest();vbv.play().catch(()=>{})}));
+document.querySelectorAll('[data-movie]').forEach(b=>b.addEventListener('click',()=>{vbv.src=(b.dataset.movieT&&matchMedia('(max-width:860px)').matches)?b.dataset.movieT:b.dataset.movie;vbp.textContent=b.dataset.ttl;vb.showModal();rest();vbv.play().catch(()=>{})}));
 vb.addEventListener('click',e=>{if(e.target===vb||e.target.classList.contains('x'))vb.close()});
 vb.addEventListener('close',()=>{if(vb.open)return;vbv.pause();vbv.removeAttribute('src');vbv.load();back()});
 // lightbox
